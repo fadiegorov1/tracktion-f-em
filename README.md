@@ -71,3 +71,4 @@ Yes. Assign a controller to the feedback amount the same way you would assign an
 Tracktion F Em is a product of Tracktion Corporation. Windows, VST3, and VST are trademarks of their respective owners. Refer to the bundled license file for third-party component terms.
 
 <!-- m:f199a8f503 -->
+
